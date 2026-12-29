@@ -1,8 +1,22 @@
-# pytest cache directory #
+# Online Clothing Store — Product Recommendation System (DS-505, Scenario 7)
 
-This directory contains data from the pytest's cache plugin,
-which provides the `--lf` and `--ff` options, as well as the `cache` fixture.
+**Student:** Zoya Eashum (Roll No. 17)  
+**Course:** DS-505 Data Mining — MNS University of Agriculture, Multan  
+**Random Seed:** `42` (reproducible synthetic generation)
 
-**Do not** commit this to version control.
+## Project Structure
+- `project.py`: Synthetic clothing catalogue & transaction generator, Apriori vs. FP-Growth sensitivity analysis, cosine similarity fallback, offline evaluation, EDA plots, and `models/artifact.joblib`.
+- `recommend.py`: Command-line interface for top-K recommendations with rule/similarity evidence.
+- `app.py`: Streamlit dashboard with Customer View, Store Insights (EDA charts), and Rules Explorer (support & confidence sliders).
+- `tests/test_project.py`: Unit tests (`pytest`).
+- `data/`: Generated `product_catalogue.csv` and `clothing_transactions.csv`.
+- `reports/`: EDA charts (`eda_*.png`), `support_sensitivity.csv`, and `offline_evaluation.csv`.
+- `models/`: Saved `artifact.joblib`.
 
-See [the docs](https://docs.pytest.org/en/stable/how-to/cache.html) for more information.
+## Setup & Run
+```powershell
+pip install -r requirements.txt
+py project.py
+py recommend.py --items P101 --sale --top-k 5
+py -m pytest -v
+streamlit run app.py
