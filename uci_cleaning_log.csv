@@ -1,0 +1,6 @@
+Step,Remaining_Rows,Removed_Rows
+Raw rows,541909,0
+Remove cancelled invoices (InvoiceNo starts with C),532621,9288
+Remove missing/empty descriptions,531167,1454
+Remove zero or negative quantities,530693,474
+Filter country == United Kingdom,485694,44999
